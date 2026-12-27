@@ -1,3 +1,4 @@
+[![Damage Calculation Test](https://github.com/yachiyo8/damage-calc-4005-gh-actions/actions/workflows/main.yml/badge.svg)](https://github.com/yachiyo8/damage-calc-4005-gh-actions/actions/workflows/main.yml)
 # damage-calc
 このモジュールでは、ダメージ計算を行うことができます。  
 
