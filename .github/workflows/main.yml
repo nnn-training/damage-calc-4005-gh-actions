@@ -15,6 +15,15 @@ jobs:
       uses: actions/setup-node@v4
       with:
         node-version: '22.22.0'
-    
+
     - run: yarn install
     - run: yarn test
+    - name: Run tests with JUnit as reporter
+
+      run: npx jest --ci --reporters=default --reporters=jest-junit
+      env:
+        JEST_JUNIT_OUTPUT_DIR: "./junit/test-results.xml"
+    - uses: actions/upload-artifact@v4
+      with:
+        path: ./junit/test-results.xml
+      if: always()
